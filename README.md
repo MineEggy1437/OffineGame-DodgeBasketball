@@ -1,5 +1,4 @@
 # OffineGame-DodgeBasketball 离线游戏-躲避篮球
-English please down.
 
 中文(Chinese)
 
