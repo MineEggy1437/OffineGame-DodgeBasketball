@@ -13,11 +13,13 @@ English（英文）
 
 A offine game,Don't do very well.
 Into the game after.You can choose the difficulty.
-Desktop can tap the A and D or ← and → to move the Egg.Telephone can touchscreen operation.Remember，Dodge the Basketball ! ! !
+Desktop can tap the A and D or ← and → to move the Egg.Telephone can touchscreen operation.
+Remember，Dodge the Basketball ! ! !
 
 PS: Author's Bilibili account name is MineEggy_1437.If you see this warehouse。Please pay attention to me.
 More language(English)Will be updated in version 2.0.0
 
 本篇文档英文部分有些使用AI翻译，如有错误，用中文向我提交反馈
 
-Some parts of the English section in this document were translated using AI. If there are any mistakes, please give me feedback in Chinese.
+Some parts of the English section in this document were translated using AI.
+If there are any mistakes, please give me feedback in Chinese.
